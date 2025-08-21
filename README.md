@@ -28,60 +28,6 @@ dim_products – Product details (category, cost, etc.)
 
 fact_sales – Sales transactions (orders, dates, quantities, revenues)
 
-🔎 What This Script Does
-
-Here’s a quick breakdown of the insights generated:
-
-Step 1: Data Exploration
-
-Explore all tables and columns in the database.
-
-Step 2: Dimension Exploration
-
-Find customer countries.
-
-List product categories, subcategories, and product names.
-
-Identify the first & last order dates.
-
-Calculate total years of sales available.
-
-Find youngest and oldest customers.
-
-Step 3: Measures Exploration
-
-Total sales, total orders, total products, and total customers.
-
-Average selling price and number of items sold.
-
-Combined report of all key metrics.
-
-Step 4: Magnitude Analysis
-
-Customers by country & gender.
-
-Products by category (count, average cost, revenue).
-
-Revenue by customers and countries.
-
-Step 5: Ranking Analysis
-
-Top 5 best-performing products.
-
-Bottom 5 worst-performing products.
-
-Top 10 customers by revenue contribution.
-
-📈 Example Insights
-
-Which countries generate the most sales?
-
-What are the top-selling products?
-
-Who are the best customers driving revenue?
-
-How much revenue comes from each product category?
-
 🚀 How to Use
 
 Clone this repository.
